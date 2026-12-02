@@ -29,10 +29,10 @@
 
 Name:		trinity-%{tde_pkg}
 Version:	14.1.6
-Release:	1
+Release:	2
 Summary:	Media player for TDE
 Group:		Applications/Multimedia
-URL:		http://www.trinitydesktop.org/
+URL:		https://www.trinitydesktop.org/
 #Url:		http://amarok.kde.org
 
 License:	GPLv2+
